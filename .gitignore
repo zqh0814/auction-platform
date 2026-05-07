@@ -1,0 +1,40 @@
+# === Java / Maven ===
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+*~
+
+# === 前端 ===
+auction-web/node_modules/
+auction-web/dist/
+auction-web/.env.local
+auction-web/.env.*.local
+
+# === Docker ===
+docker/.env
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === 日志 ===
+logs/
+*.log
+
+# === 敏感信息 ===
+application-local.yml
+application-*.yml.bak
+*.pem
+*.key
