@@ -1,0 +1,22 @@
+# 后端代码归A所有
+/auction-common/     @zqh0814
+/auction-user/       @zqh0814
+/auction-auction/    @zqh0814
+/auction-bid/        @zqh0814
+/auction-registration/ @zqh0814
+/auction-consignment/ @zqh0814
+/auction-content/    @zqh0814
+/auction-venue/      @zqh0814
+/auction-notify/     @zqh0814
+/auction-audit/      @zqh0814
+/auction-search/     @zqh0814
+/auction-admin/      @zqh0814
+/pom.xml             @zqh0814
+/docker/             @zqh0814
+/sql/                @zqh0814
+
+# 前端代码归B所有（TODO：替换为B的GitHub用户名）
+/auction-web/        @B的GitHub用户名
+
+# 共享文档需两人都Review（TODO：添加B的GitHub用户名）
+/docs/               @zqh0814 @B的GitHub用户名
